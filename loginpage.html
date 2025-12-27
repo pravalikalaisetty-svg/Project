@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="loginpage.css">
+
+<script>
+    function validate(form){
+        var a1 = form.t1.value;
+        var a2 = form.pass1.value;
+
+        if (a1 == ""){
+            alert("Please enter your Username");
+            return false;
+        }
+        if (a2 == ""){
+            alert("Please enter your Password");
+        return false;
+        }
+        if (a1 != a2){
+            alert("Username and Password must match!");
+        return false;
+        }
+    return true; 
+    }
+</script>
+</head>
+<body>
+<header>
+<h1>MY SMARTASSESS</h1>
+</header>
+<section class="login-box">
+<h2>LOGIN DETAILS</h2>
+<form name="form1" method="post" action="index.html">
+
+Username:
+<input type="text" name="t1"><br><br>
+
+Password:
+<input type="password" name="pass1"><br><br>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset" onclick="return validate(this.form)">
+</form>
+</section>
+</body>
+</html>
